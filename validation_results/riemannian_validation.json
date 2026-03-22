@@ -1,0 +1,36 @@
+{
+  "baseline": {
+    "riemannian_enabled": false,
+    "total_return": 1.114803525062369,
+    "sharpe_ratio": 0.2500473121838165,
+    "max_drawdown": -2.5275427750966695,
+    "n_rebalances": 12,
+    "simulation_days": 227,
+    "final_portfolio_value": 101114.80352506237,
+    "start_date": "2025-04-02 00:00:00",
+    "end_date": "2025-11-14 00:00:00",
+    "avg_daily_return": 0.005489639446395472,
+    "volatility": 5.532509541533055
+  },
+  "with_riemannian": {
+    "riemannian_enabled": true,
+    "total_return": 1.114803525062369,
+    "sharpe_ratio": 0.2500473121838165,
+    "max_drawdown": -2.5275427750966695,
+    "n_rebalances": 12,
+    "simulation_days": 227,
+    "final_portfolio_value": 101114.80352506237,
+    "start_date": "2025-04-02 00:00:00",
+    "end_date": "2025-11-14 00:00:00",
+    "avg_daily_return": 0.005489639446395472,
+    "volatility": 5.532509541533055
+  },
+  "improvements": {
+    "delta_return": 0.0,
+    "delta_sharpe": 0.0,
+    "delta_drawdown": 0.0,
+    "delta_days": 0,
+    "completion_ratio": 1.0
+  },
+  "timestamp": "2026-02-26T16:37:36.199644"
+}

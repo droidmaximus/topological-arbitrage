@@ -1,0 +1,24 @@
+{
+  "period_name": "Q1_2026",
+  "description": "Q1 2026 Out-of-Sample",
+  "start_date": "2026-01-02",
+  "end_date": "2026-03-03",
+  "trading_days": 37,
+  "initial_capital": 100000,
+  "final_value": 100372.5258596141,
+  "total_return": 0.37252585961411455,
+  "sharpe_ratio": 0.2292617763853345,
+  "max_drawdown": -7.352428204782702,
+  "num_trades": 741,
+  "num_rebalances": 37,
+  "configuration": {
+    "n_longs": 10,
+    "n_shorts": 10,
+    "rebalance_interval": 1,
+    "universe_size": 80,
+    "window_size": 60,
+    "laplacian_alpha": 0.8,
+    "regime_filters_enabled": true
+  },
+  "timestamp": "2026-03-03T11:06:23.361317"
+}
