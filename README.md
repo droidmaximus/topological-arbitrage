@@ -28,7 +28,7 @@ Watch how the stock correlation landscape shifts through time. Peaks represent s
 
 ![Topology Terrain 2025 with 2024 Warmup](visualizations/topology_terrain_daily_2025_with_2024warmup.gif)
 
-See all visualizations in [visualizations/](visualizations/) and detailed analysis in [docs/archive/RESULTS.md](docs/archive/RESULTS.md).
+See all visualizations in [visualizations/](visualizations/) and detailed analysis in [docs/RESULTS.md](docs/RESULTS.md).
 
 ---
 
