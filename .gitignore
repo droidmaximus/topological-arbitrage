@@ -4,6 +4,8 @@ __pycache__/
 *$py.class
 *.so
 .Python
+/.venv/
+.venv/
 env/
 venv/
 ENV/
@@ -38,8 +40,8 @@ wheels/
 # Data and Caches
 data_cache/
 *.csv
-!our_stocks.csv
-!fundamentals.csv
+our_stocks.csv
+fundamentals.csv
 
 # Logs and State (development)
 paper_trading_logs/
