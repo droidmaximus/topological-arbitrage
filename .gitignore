@@ -46,11 +46,7 @@ paper_trading_logs/
 live_trading_logs/
 live_trading_state/
 paper_trading_reports/
-
-# Results (development - keep in repo)
-# publication_results/ - intentionally not ignored
-# validation_results/ - intentionally not ignored
-# q1_2026_results/ - intentionally not ignored
+docs/archive/
 
 # OS
 .DS_Store
@@ -70,3 +66,6 @@ visualizations/
 *.bak
 *.tmp
 .temp/
+
+# Local agent notes
+agents.md

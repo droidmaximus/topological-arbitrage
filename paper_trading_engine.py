@@ -314,11 +314,3 @@ class PaperTradingEngine:
             'num_rebalances': self.rebalance_count,
             'days_tracked': len(self.daily_returns)
         }
-
-
-if __name__ == "__main__":
-    # Test initialization
-    engine = PaperTradingEngine()
-    print("\n✅ Paper trading engine initialized successfully")
-    print(f"   Initial capital: ${engine.initial_capital:,.0f}")
-    print(f"   Start date: {engine.start_date.date()}")

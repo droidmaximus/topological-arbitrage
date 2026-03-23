@@ -203,28 +203,3 @@ def cross_sectional_standardize(residuals: pd.DataFrame, window: int = 20) -> pd
             standardized.iloc[i] = residuals.iloc[i]
     
     return standardized
-
-
-if __name__ == "__main__":
-    # Test CAPM computation
-    from data_loader import load_prices, get_spy_returns
-    
-    prices = load_prices()
-    returns = compute_returns(prices)
-    spy_returns = get_spy_returns(prices)
-    
-    print(f"Returns shape: {returns.shape}")
-    print(f"SPY returns shape: {spy_returns.shape}")
-    
-    # Compute CAPM residuals
-    residuals = compute_capm_residuals(returns, spy_returns)
-    
-    print(f"\nCAPM Residuals shape: {residuals.shape}")
-    print(f"Residuals mean: {residuals.mean().mean():.6f}")
-    print(f"Residuals std: {residuals.std().mean():.6f}")
-    print(f"NaN count: {residuals.isna().sum().sum()}")
-    
-    # Check beta distribution
-    betas = compute_rolling_beta(returns, spy_returns)
-    print(f"\nBeta distribution (latest date):")
-    print(betas.iloc[-1].describe())

@@ -245,23 +245,3 @@ def align_and_fill(
 def get_available_tickers(prices: pd.DataFrame) -> list:
     """Get list of tickers available in price data."""
     return [col for col in prices.columns if col != "Date"]
-
-
-if __name__ == "__main__":
-    # Test data loading
-    prices = load_prices()
-    print(f"Loaded prices: {prices.shape}")
-    print(f"Date range: {prices.index[0]} to {prices.index[-1]}")
-    print(f"Tickers: {len(prices.columns)}")
-    
-    volumes = load_volumes()
-    print(f"\nLoaded volumes: {volumes.shape}")
-    
-    fundamentals = load_fundamentals()
-    print(f"\nLoaded fundamentals: {fundamentals.shape}")
-    
-    spy_returns = get_spy_returns(prices)
-    print(f"\nSPY returns: {spy_returns.shape}, mean={spy_returns.mean():.4f}, std={spy_returns.std():.4f}")
-    
-    tickers = get_available_tickers(prices)
-    print(f"\nAvailable tickers (first 20): {tickers[:20]}")

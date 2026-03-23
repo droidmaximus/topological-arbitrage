@@ -1,6 +1,6 @@
-# Topological Long-Short Arbitrage Strategy
+# Topological Arbitrage
 
-A market-neutral trading system that uses graph Laplacian diffusion on stock correlations to identify and exploit mean-reversion opportunities.
+Adaptive market-neutral statistical arbitrage using graph diffusion, multi-layer regime detection, and Riemannian correlation geometry.
 
 ## Performance (2025)
 
@@ -28,7 +28,7 @@ Watch how the stock correlation landscape shifts through time. Peaks represent s
 
 ![Topology Terrain 2025 with 2024 Warmup](visualizations/topology_terrain_daily_2025_with_2024warmup.gif)
 
-See all visualizations in [visualizations/](visualizations/) and detailed analysis in [RESULTS.md](RESULTS.md).
+See all visualizations in [visualizations/](visualizations/) and detailed analysis in [docs/archive/RESULTS.md](docs/archive/RESULTS.md).
 
 ---
 

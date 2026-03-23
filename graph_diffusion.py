@@ -260,38 +260,3 @@ def detect_regime_spectral(
     except Exception as e:
         warnings.warn(f"Regime detection failed: {e}, defaulting to bullish")
         return 1
-
-
-if __name__ == "__main__":
-    # Test Laplacian decomposition
-    from data_loader import load_prices
-    from capm import compute_returns, compute_capm_residuals, get_spy_returns
-    
-    prices = load_prices()
-    returns = compute_returns(prices)
-    spy_returns = get_spy_returns(prices)
-    residuals = compute_capm_residuals(returns, spy_returns)
-    
-    # Test decomposition on one day
-    print("Testing Laplacian decomposition...")
-    print(f"Residuals shape: {residuals.shape}")
-    
-    # Get recent non-NaN slice
-    residuals_clean = residuals.dropna()
-    if len(residuals_clean) > 20:
-        recent_residuals = residuals_clean.iloc[-20:]
-        corr, lap = build_correlation_graph(recent_residuals)
-        print(f"Correlation shape: {corr.shape}")
-        print(f"Laplacian shape: {lap.shape}")
-        print(f"Laplacian condition number: {np.linalg.cond(lap):.2e}")
-        
-        # Decompose last day
-        today = recent_residuals.iloc[-1]
-        smooth, rough = decompose_signals(today, lap)
-        print(f"\nSmooth component (mean): {smooth.mean():.6f}")
-        print(f"Rough component (mean): {rough.mean():.6f}")
-        print(f"Reconstruction error: {np.linalg.norm(today.fillna(today.mean()).values - (smooth + rough)):.6f}")
-        
-        # Test regime detection
-        regime = detect_regime_spectral(lap)
-        print(f"Detected regime: {regime} (0=defensive, 1=bullish)")
